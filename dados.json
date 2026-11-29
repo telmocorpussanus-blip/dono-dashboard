@@ -1,5 +1,5 @@
 {
-  "data": "2026-11-28T15:54:08.248898",
+  "data": "2026-11-29T15:56:26.898549",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now? - Yahoo Finance",
         "• Microsoft After The Selloff: A 24x P/E With A $47 Billion Customer (NA",
-        "• What's Going On With Microsoft Stock Today? - Benzinga"
+        "• Tech Stock Sell-Off: Down 13%, Is Microsoft a Buy Now? - Yahoo Finance",
+        "• Bill Ackman’s Microsoft sale hides a surprising $310 bet - TheStreet"
       ]
     },
     {
@@ -18,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Why Is Amazon Stock Surging on Friday? - Benzinga",
         "• Amazon Stock Gets Black Friday Boost As Analysts Size Up Holiday Spend",
-        "✓ Amazon’s CEO, CFO and AWS Chief All Just Sold Amazon Stock - Yahoo Fin"
+        "• Jeff Bezos Just Gave Away Nearly $200 Million of Amazon Stock. He Once",
+        "• Amazon Stock Is Up 6% in November While the Nasdaq Is Down 5%. History"
       ]
     },
     {
@@ -29,9 +29,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• Chip stocks lead a Black Friday rally, but Nvidia misses out: AlphaChe",
-        "• Should You Buy Nvidia Stock Before CEO Jensen Huang Testifies in Front",
-        "• Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 20"
+        "• Is Nvidia a generational buying opportunity — or the AI trade's bigges",
+        "• Nvidia Stock Is Still Down 38% From Its Peak Despite Jensen Huang's Re",
+        "• Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Sto"
       ]
     },
     {
@@ -41,8 +41,8 @@
       "status": "amarelo",
       "sinais": [
         "• Daiichi Sankyo Company Stock Price Forecast. Should You Buy DSNKY? - S",
-        "• Daiichi Kigenso Kagaku Kogyo Co., Ltd. (4082.T) stock price, news, quo",
-        "• Challenger says revised Daiichi Life takeover offer falls short, share"
+        "• Daiichi Sankyo Company, Limited (DSNKY) Analyst/Investor Day - Slidesh",
+        "• Daiichi Kigenso Kagaku Kogyo Co., Ltd. (4082.T) stock price, news, quo"
       ]
     },
     {
@@ -52,8 +52,8 @@
       "status": "verde",
       "sinais": [
         "• Novo Nordisk Stock And Other GLP 1 Leaders Worth Watching Now - Yahoo ",
-        "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar",
-        "✓ JPMorgan Predicted Strong Wegovy Pill Sales (and Was Right). Is Novo N"
+        "• Novo Nordisk Just Raised Its Outlook for the Third Time This Year. Is ",
+        "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
       ]
     },
     {
@@ -64,7 +64,7 @@
       "sinais": [
         "• Reflecting On Consumer Finance Stocks’ Q2 Earnings: Sallie Mae (NASDAQ",
         "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
-        "• Why is Sallie Mae stock plunging today? - Investing.com"
+        "• Looking for Scholarships? Sallie Shares 5 Ways Students and Families C"
       ]
     },
     {
@@ -73,8 +73,8 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Here’s How Many Shares of Realty Income You’d Need for $100 in Monthly",
-        "• Here Is What $100,000 in These 5 Monthly Dividend Stocks Pays Every Mo",
+        "• Realty Income (O) Stock Could Be 46% Undervalued On Cash Flow - Yahoo ",
+        "• 3 Monthly Dividend Stocks That Just Raised Their Payouts - 24/7 Wall S",
         "• $200 a Month in Realty Income Could Generate $150 in Monthly Dividends"
       ]
     }
