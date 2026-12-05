@@ -1,16 +1,12 @@
 {
-  "data": "2026-12-04T15:33:19.885422",
+  "data": "2026-12-05T16:00:57.583708",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": [
-        "• Snowflake stock soars on solid Q3 revenue, expanded Microsoft deal - Y",
-        "• Microsoft Stock At Risk Of Giving Up Gains Amid Potential 'AI Winter'.",
-        "• Microsoft, Oracle, Nvidia, Anthropic, and More Stocks That Explain Tod"
-      ]
+      "sinais": []
     },
     {
       "ticker": "AMZN",
@@ -19,8 +15,8 @@
       "status": "verde",
       "sinais": [
         "✓ Why AWS, not Prime packages, could power Amazon stock in 2027 - Yahoo ",
-        "• Jeff Bezos gave away $629 million in Amazon stock in 2026, less than 0",
-        "• Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Ch"
+        "• Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Ch",
+        "• Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leadi"
       ]
     },
     {
@@ -28,11 +24,7 @@
       "nome": "NVIDIA",
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
-      "sinais": [
-        "• Nvidia Stock Plummets on Report It Is Delaying Its 10-Q - Barron's",
-        "• Nvidia Reportedly Delays 10-Q Filing After Huang's Congressional Grill",
-        "• Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia &"
-      ]
+      "sinais": []
     },
     {
       "ticker": "D4S",
@@ -51,7 +43,7 @@
       "tese": "Tiro a fome com hormona",
       "status": "verde",
       "sinais": [
-        "• Novo Nordisk (NVO) Stock Could Be Undervalued Despite Its 55% Slump - ",
+        "✓ Novo Nordisk’s Wegovy Pill Is Changing the Mix of Its Obesity Sales - ",
         "• Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill ",
         "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
       ]
@@ -63,8 +55,8 @@
       "status": "verde",
       "sinais": [
         "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
-        "• SLM Corp (SLM): Temporary Net Interest Income Drag Masks Intact Earnin",
-        "• Will Q3 Loss Change Sallie Mae Stock's Narrative - Simply Wall St"
+        "• SLM Corporation (SLMBP) Stock Price, News, Quote & History - Yahoo! Fi",
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S"
       ]
     },
     {
@@ -73,9 +65,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income Pays Every Month. Here’s How Many Shares It Takes to Col",
-        "• AGNC at $8 or Realty Income at $60: Which Monthly Dividend Stock Could",
-        "• Realty Income's European Expansion: Can It Unlock Growth? - Yahoo Fina"
+        "• Realty Income Stock Is Up More Than 10% Since October, and the Climb C",
+        "• How Many Shares of Realty Income Do You Need to Own to Generate $5,000",
+        "• How Many Shares of Realty Income Do You Need to Own to Generate $5,000"
       ]
     }
   ]
