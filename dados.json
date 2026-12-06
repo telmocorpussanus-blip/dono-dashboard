@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-05T16:00:57.583708",
+  "data": "2026-12-06T16:02:49.189096",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -14,9 +14,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "✓ Why AWS, not Prime packages, could power Amazon stock in 2027 - Yahoo ",
-        "• Amazon Stock Clears Key Level As Analysts Offer Bullish Views On AI Ch",
-        "• Andy Jassy Puts Amazon’s Open Ergo Model “in the Ballpark of the Leadi"
+        "• Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own",
+        "• Bank of America delivers a clear 2027 message on Amazon stock - TheStr",
+        "✓ Amazon: Strong AWS Momentum Could Drive A FY27 Rebound (NASDAQ:AMZN) -"
       ]
     },
     {
@@ -24,7 +24,11 @@
       "nome": "NVIDIA",
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
-      "sinais": []
+      "sinais": [
+        "• A US government stake in Nvidia would cost more than $300 billion: Cha",
+        "• Nvidia Shares Lead Renewed Slide in Tech Stocks - WSJ",
+        "• NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry"
+      ]
     },
     {
       "ticker": "D4S",
@@ -32,7 +36,7 @@
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
       "sinais": [
-        "• Daiichi Sankyo Company, Limited (DSNKY) Stock Price, News, Quote & His",
+        "• Daiichi Sankyo Company, Limited (4568.T) Stock Price, News, Quote & Hi",
         "• Australia's Challenger gets revised takeover offer from Japan's Daiich",
         "• Daiichi Sankyo flags accounting error, as shares tank despite revenue "
       ]
@@ -43,9 +47,9 @@
       "tese": "Tiro a fome com hormona",
       "status": "verde",
       "sinais": [
-        "✓ Novo Nordisk’s Wegovy Pill Is Changing the Mix of Its Obesity Sales - ",
-        "• Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill ",
-        "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
+        "• Novo Nordisk (NVO) Stock Could Be Undervalued Despite Its 55% Slump - ",
+        "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar",
+        "• Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill "
       ]
     },
     {
@@ -55,8 +59,8 @@
       "status": "verde",
       "sinais": [
         "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
-        "• SLM Corporation (SLMBP) Stock Price, News, Quote & History - Yahoo! Fi",
-        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S"
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
+        "• SLM (Nasdaq:SLM) - Stock Analysis - Simply Wall St"
       ]
     },
     {
@@ -65,9 +69,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income Stock Is Up More Than 10% Since October, and the Climb C",
-        "• How Many Shares of Realty Income Do You Need to Own to Generate $5,000",
-        "• How Many Shares of Realty Income Do You Need to Own to Generate $5,000"
+        "• Realty Income's Monthly Dividend: Check This Number Before Trusting th",
+        "• Realty Income Pays Every Month. Here’s How Many Shares It Takes to Col",
+        "• I'm 66 and Want to Put $300,000 Into Realty Income for a Monthly Check"
       ]
     }
   ]
