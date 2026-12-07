@@ -1,12 +1,16 @@
 {
-  "data": "2026-12-06T16:02:49.189096",
+  "data": "2026-12-07T20:23:49.201578",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• Microsoft Stock Isn’t Nvidia But It’s in the Same Slump. Why It’s Stil",
+        "• Microsoft stock is getting crushed. OpenAI's slowdown may be to blame ",
+        "• Satya Nadella Says the Question Is Now “How Much Intelligence the Task"
+      ]
     },
     {
       "ticker": "AMZN",
@@ -14,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own",
-        "• Bank of America delivers a clear 2027 message on Amazon stock - TheStr",
-        "✓ Amazon: Strong AWS Momentum Could Drive A FY27 Rebound (NASDAQ:AMZN) -"
+        "• Prediction: This Will Be Amazon's Stock Price at the End of 2027 - Yah",
+        "• Amazon.Com Inc (AMZN) Stock Price and Data - Business Insider",
+        "• Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Ha"
       ]
     },
     {
@@ -25,9 +29,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• A US government stake in Nvidia would cost more than $300 billion: Cha",
-        "• Nvidia Shares Lead Renewed Slide in Tech Stocks - WSJ",
-        "• NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry"
+        "• Nvidia’s stock drops as 10-Q delay raises fresh questions for investor",
+        "• Nvidia stock leads chip sector lower as Micron gets a downgrade - Yaho",
+        "• Nasdaq 100 Falls 2% as Nvidia Leads Tech Selloff: Markets Wrap - Bloom"
       ]
     },
     {
@@ -36,7 +40,7 @@
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
       "sinais": [
-        "• Daiichi Sankyo Company, Limited (4568.T) Stock Price, News, Quote & Hi",
+        "• Daiichi Sankyo Company, Limited (DSNKY) Stock Price, News, Quote & His",
         "• Australia's Challenger gets revised takeover offer from Japan's Daiich",
         "• Daiichi Sankyo flags accounting error, as shares tank despite revenue "
       ]
@@ -49,7 +53,7 @@
       "sinais": [
         "• Novo Nordisk (NVO) Stock Could Be Undervalued Despite Its 55% Slump - ",
         "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar",
-        "• Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill "
+        "• AbbVie vs. Novo Nordisk: Which Pharmaceutical Stock Is a Better Buy fo"
       ]
     },
     {
@@ -58,7 +62,7 @@
       "tese": "Empresto a jovens",
       "status": "verde",
       "sinais": [
-        "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
+        "• SLM Corporation (SLMBP) Stock Price, News, Quote & History - Yahoo! Fi",
         "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
         "• SLM (Nasdaq:SLM) - Stock Analysis - Simply Wall St"
       ]
@@ -69,9 +73,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income's Monthly Dividend: Check This Number Before Trusting th",
-        "• Realty Income Pays Every Month. Here’s How Many Shares It Takes to Col",
-        "• I'm 66 and Want to Put $300,000 Into Realty Income for a Monthly Check"
+        "• Realty Income Stock Is Up More Than 10% Since October, and the Climb C",
+        "• How Many Shares of Realty Income Do You Need to Own to Generate $5,000",
+        "• Realty Income Corp. stock outperforms competitors on strong trading da"
       ]
     }
   ]
