@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-08T19:13:11.098260",
+  "data": "2026-12-09T21:54:55.708656",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• Jim Cramer Weighed Selling Microsoft Before Its OpenAI Deal Changed - ",
-        "• Dear Microsoft Stock Fans, Mark Your Calendars for December 8 - Barcha",
-        "• Microsoft Stock Jumps: What's Happening? - Benzinga"
+        "• Microsoft Stock (NASDAQ:MSFT) Sinks as it Warns About New AI-Only Lang",
+        "• 3 AI Software Stocks Could Soar Between 35% and 124% in 2027, Accordin",
+        "✓ Opinion: “98% of People Will Get Marginal Value Out of AI,” per Axios’"
       ]
     },
     {
@@ -18,8 +18,8 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Prediction: This Will Be Amazon's Stock Price at the End of 2027 - Yah",
-        "• Amazon’s stock could surge more than 40% as heavy AI spending pays off",
+        "• Own Alphabet? Its AI Dollars Beat Amazon’s So Far - Trefis",
+        "• Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — ",
         "• Why Amazon Was Named Top Pick For 2027 Amid AI Debate - Investor's Bus"
       ]
     },
@@ -29,9 +29,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
+        "• Nvidia stock poised to snap 5-day losing streak as investors await fin",
         "• Trump faced up to $104 million in Nvidia-linked stock losses before he",
-        "• Nvidia stock wavers after 4-day losing streak as Trump defends company",
-        "• Nvidia put stocks on shaky ground. The Fed could add to the pressure -"
+        "• Just how shady is Trump’s Nvidia stock? - The Verge"
       ]
     },
     {
@@ -40,8 +40,8 @@
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
       "sinais": [
+        "• Daiichi Sankyo Company, Limited (4568.T) Stock Price, News, Quote & Hi",
         "• Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appo",
-        "• Daiichi Sankyo Company, Limited (DSNKY) Stock Price, News, Quote & His",
         "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
       ]
     },
@@ -49,10 +49,10 @@
       "ticker": "NVO",
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
-      "status": "verde",
+      "status": "vermelho",
       "sinais": [
+        "🔴 Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My H",
         "• Novo Nordisk A/S Repurchases B Shares Under DKK 15 Billion Programme -",
-        "• Novo Nordisk Stock Is 72% Below Its Record. Does the New Ozempic Pill ",
         "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
       ]
     },
@@ -73,8 +73,8 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income Corporation (O) Stock Price and Data - Business Insider",
-        "• Realty Income Corp. (O) Upgraded to Buy: Here's Why - Yahoo Finance",
+        "• Realty Income (O) Raises Its Dividend Again, Is The Stock Still Underv",
+        "• Meet the Monthly Dividend Stock I'd Buy Before the End of 2026 and Hol",
         "• Realty Income Stock Is Up More Than 10% Since October, and the Climb C"
       ]
     }
