@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-09T21:54:55.708656",
+  "data": "2026-12-10T23:40:40.404954",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• Microsoft Stock (NASDAQ:MSFT) Sinks as it Warns About New AI-Only Lang",
-        "• 3 AI Software Stocks Could Soar Between 35% and 124% in 2027, Accordin",
-        "✓ Opinion: “98% of People Will Get Marginal Value Out of AI,” per Axios’"
+        "• Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad ",
+        "• Microsoft Shares Slump on Wednesday - Forbes",
+        "• Microsoft stock is getting crushed. OpenAI's slowdown may be to blame "
       ]
     },
     {
@@ -18,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Own Alphabet? Its AI Dollars Beat Amazon’s So Far - Trefis",
-        "• Jeff Bezos, in 2018, predicted Amazon will eventually 'go bankrupt' — ",
-        "• Why Amazon Was Named Top Pick For 2027 Amid AI Debate - Investor's Bus"
+        "• Amazon is losing the fight against Mamdani-backed delivery worker bill",
+        "✓ Is Amazon Stock a Buy After AWS re:Invent? - The Motley Fool",
+        "• Amazon Stock (Slips) Despite a New Leo Launch Agreement with Relativit"
       ]
     },
     {
@@ -29,9 +29,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• Nvidia stock poised to snap 5-day losing streak as investors await fin",
-        "• Trump faced up to $104 million in Nvidia-linked stock losses before he",
-        "• Just how shady is Trump’s Nvidia stock? - The Verge"
+        "• Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Aw",
+        "• Stocks tank after Fed hikes rates and signals more are on the way - NB",
+        "• Nvidia’s Stock Erases Gains Since Jensen Huang’s Return - The New York"
       ]
     },
     {
@@ -40,19 +40,19 @@
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
       "sinais": [
-        "• Daiichi Sankyo Company, Limited (4568.T) Stock Price, News, Quote & Hi",
-        "• Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appo",
-        "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
+        "• Daiichi Sankyo Company, Limited (4568.T) stock price, news, quote and ",
+        "• Daiichi Sankyo flags accounting error, as shares tank despite revenue ",
+        "• Challenger says revised Daiichi Life takeover offer falls short, share"
       ]
     },
     {
       "ticker": "NVO",
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
-      "status": "vermelho",
+      "status": "verde",
       "sinais": [
-        "🔴 Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My H",
-        "• Novo Nordisk A/S Repurchases B Shares Under DKK 15 Billion Programme -",
+        "• Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better",
+        "• Novo Nordisk Stock And Other GLP 1 Leaders Worth Watching Now - Yahoo ",
         "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
       ]
     },
@@ -62,9 +62,9 @@
       "tese": "Empresto a jovens",
       "status": "verde",
       "sinais": [
-        "• SLM Corporation (SLMBP) Stock Price, News, Quote & History - Yahoo! Fi",
-        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated",
-        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S"
+        "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
+        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated"
       ]
     },
     {
@@ -73,9 +73,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income (O) Raises Its Dividend Again, Is The Stock Still Underv",
+        "• Want $3,500 in Passive Income Paid Monthly? Invest $10,000 in Each of ",
         "• Meet the Monthly Dividend Stock I'd Buy Before the End of 2026 and Hol",
-        "• Realty Income Stock Is Up More Than 10% Since October, and the Climb C"
+        "• 138th Common Stock Monthly Dividend Increase Declared by Realty Income"
       ]
     }
   ]
