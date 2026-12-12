@@ -1,27 +1,19 @@
 {
-  "data": "2026-12-10T23:40:40.404954",
+  "data": "2026-12-12T00:01:44.910817",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": [
-        "• Microsoft Stock Jumps After the US Open: A 5-Point Proposal from Brad ",
-        "• Microsoft Shares Slump on Wednesday - Forbes",
-        "• Microsoft stock is getting crushed. OpenAI's slowdown may be to blame "
-      ]
+      "sinais": []
     },
     {
       "ticker": "AMZN",
       "nome": "Amazon",
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
-      "sinais": [
-        "• Amazon is losing the fight against Mamdani-backed delivery worker bill",
-        "✓ Is Amazon Stock a Buy After AWS re:Invent? - The Motley Fool",
-        "• Amazon Stock (Slips) Despite a New Leo Launch Agreement with Relativit"
-      ]
+      "sinais": []
     },
     {
       "ticker": "NVDA",
@@ -29,9 +21,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• Jensen Huang’s Scandal Costs Him Up To $189 Million In Nvidia Stock Aw",
-        "• Stocks tank after Fed hikes rates and signals more are on the way - NB",
-        "• Nvidia’s Stock Erases Gains Since Jensen Huang’s Return - The New York"
+        "• Could Investing $10,000 in Nvidia Stock in December Make You $100,000 ",
+        "• GOP Sen. Rand Paul called for a stock trading ban, after buying Nvidia",
+        "• Here’s how bad the Nvidia scandal could get - Vox"
       ]
     },
     {
@@ -39,11 +31,7 @@
       "nome": "Daiichi",
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
-      "sinais": [
-        "• Daiichi Sankyo Company, Limited (4568.T) stock price, news, quote and ",
-        "• Daiichi Sankyo flags accounting error, as shares tank despite revenue ",
-        "• Challenger says revised Daiichi Life takeover offer falls short, share"
-      ]
+      "sinais": []
     },
     {
       "ticker": "NVO",
@@ -51,9 +39,9 @@
       "tese": "Tiro a fome com hormona",
       "status": "verde",
       "sinais": [
-        "• Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better",
-        "• Novo Nordisk Stock And Other GLP 1 Leaders Worth Watching Now - Yahoo ",
-        "• Novo Nordisk: What We Think of the Stock After Earnings - Morningstar"
+        "• Novo Nordisk (NVO) Stock Moves -2.18%: What You Should Know - Yahoo Fi",
+        "• A $260 Million Reason Why Novo Nordisk Stock Is Rising Today - Trading",
+        "• Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better"
       ]
     },
     {
@@ -63,8 +51,8 @@
       "status": "verde",
       "sinais": [
         "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
-        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
-        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated"
+        "• A $2.6 Billion Fund Bought These 3 Dividend Stocks Last Quarter - TIKR",
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S"
       ]
     },
     {
@@ -72,11 +60,7 @@
       "nome": "Realty Income",
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
-      "sinais": [
-        "• Want $3,500 in Passive Income Paid Monthly? Invest $10,000 in Each of ",
-        "• Meet the Monthly Dividend Stock I'd Buy Before the End of 2026 and Hol",
-        "• 138th Common Stock Monthly Dividend Increase Declared by Realty Income"
-      ]
+      "sinais": []
     }
   ]
 }
