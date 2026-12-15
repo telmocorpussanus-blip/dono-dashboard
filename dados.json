@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-13T22:27:05.020070",
+  "data": "2026-12-15T03:00:57.397760",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• I'm 58, Took Microsoft's Buyout and Retire Dec. 31 With $400,000 of Co",
-        "• Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027. - Yah",
-        "• Microsoft (MSFT) Could Be 42% Undervalued As OpenAI Miss Fuels AI Doub"
+        "• Microsoft: 18x Earnings Is Absurd (NASDAQ:MSFT) - Seeking Alpha",
+        "• Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 Aft",
+        "• Microsoft Stock (NASDAQ:MSFT) Slips amid Changes at the UK Atomic Ener"
       ]
     },
     {
@@ -18,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Not Alphabet. Not Microsoft. Here’s My Top Cloud Stock for 2027. - Yah",
-        "• Is Amazon Stock Down On AI Or New York? - Trefis",
-        "• Amazon Stock (Slips) Despite a New Leo Launch Agreement with Relativit"
+        "✓ Amazon stock forecast 2027: Why one Wall Street bank sees big gains as",
+        "• Jim Cramer reveals painful Amazon stock mistake and 1-in-100 rule - Th",
+        "• Why 1 Wall Street Analyst Calls Amazon a Top Pick Heading Into 2027 - "
       ]
     },
     {
@@ -29,9 +29,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This",
-        "• Nvidia stock erases gains sparked by Jensen Huang’s surprise return - ",
-        "• Not Nvidia. Not Broadcom. This AI Chipmaker Just Posted Record Revenue"
+        "• Nvidia investors may be walking into a dangerous trap - Yahoo Finance",
+        "• Nvidia Stock’s Next Big Catalyst Is in Washington, Not Wall Street - B",
+        "• Nvidia Investors Should Watch Howard Lutnick on Thursday, Not Jensen H"
       ]
     },
     {
@@ -41,8 +41,8 @@
       "status": "amarelo",
       "sinais": [
         "• Daiichi Sankyo Company, Limited (DSNKY) stock price, news, quote and h",
-        "• Daiichi Life Group Inc (8750: TYO) Stock Price & News - Google",
-        "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
+        "• Australia's Challenger gets revised takeover offer from Japan's Daiich",
+        "• Daiichi Sankyo flags accounting error, as shares tank despite revenue "
       ]
     },
     {
@@ -50,11 +50,7 @@
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
       "status": "verde",
-      "sinais": [
-        "• Novo Nordisk (NVO) Stock Moves -2.18%: What You Should Know - Yahoo Fi",
-        "• Johnson & Johnson vs. Novo Nordisk: Which Healthcare Stock Is a Better",
-        "• Novo-Nordisk A/S (NVO) Stock Price and Data - Business Insider"
-      ]
+      "sinais": []
     },
     {
       "ticker": "SLM",
@@ -63,8 +59,8 @@
       "status": "verde",
       "sinais": [
         "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
-        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated",
-        "• SLM Corporation (SLM) stock price, news, quote and history - Yahoo Fin"
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
+        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated"
       ]
     },
     {
@@ -72,11 +68,7 @@
       "nome": "Realty Income",
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
-      "sinais": [
-        "• Realty Income (O) Stock May Be 48% Undervalued After $10b Investment P",
-        "• Tired of AI Stock Volatility? These 3 Dividend Stocks Offer Stability ",
-        "• O Yes, Bill Ackman Should Consider Buying Realty Income Now (NYSE:O) -"
-      ]
+      "sinais": []
     }
   ]
 }
