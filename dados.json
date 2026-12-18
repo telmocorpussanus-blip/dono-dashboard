@@ -1,27 +1,19 @@
 {
-  "data": "2026-12-17T13:54:48.879776",
+  "data": "2026-12-18T13:31:05.028855",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": [
-        "• $10,000 in Microsoft Stock vs. $10,000 in Tesla: Which Could Be Worth ",
-        "• Microsoft Stock Just Fell 20% From Its Record High for the 15th Time S",
-        "• Broadcom, Cisco, and Microsoft Are Among This AI Analyst’s Top Stock P"
-      ]
+      "sinais": []
     },
     {
       "ticker": "AMZN",
       "nome": "Amazon",
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
-      "sinais": [
-        "• This Wall Street Analyst's Top 3 Picks for 2027 Are Too Good to Ignore",
-        "• Amazon Stock Slides: What's Going On? - Benzinga",
-        "• STMicro stock pops on Amazon Web Services, Almae deals (STM) - Seeking"
-      ]
+      "sinais": []
     },
     {
       "ticker": "NVDA",
@@ -29,9 +21,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• Nvidia’s stock plunge: How the Jensen Huang scandal unfolded - CNN",
-        "• Trump on Nvidia and Jensen Huang: 'I don't want to preside over a depr",
-        "• Jensen Huang Predicted a $1 Trillion Order Backlog for Nvidia. 9 Month"
+        "• See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
+        "• Nvidia stock jumps nearly 12% on cloud business model report as AI tra",
+        "• Micron Spoils the Stock Market Fun—For Now - Barron's"
       ]
     },
     {
@@ -39,44 +31,28 @@
       "nome": "Daiichi",
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
-      "sinais": [
-        "• Daiichi Sankyo Company Stock Price Forecast. Should You Buy DSNKY? - S",
-        "• Daiichi Sankyo (TSE:4568) Stock Still Looks Undervalued After COO Appo",
-        "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
-      ]
+      "sinais": []
     },
     {
       "ticker": "NVO",
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
       "status": "verde",
-      "sinais": [
-        "• Is Novo Nordisk the Cheapest Way to Own the Obesity Boom? Here's My Ho",
-        "• Novo Nordisk Is Down 21% in 2026 Despite the “Strongest Ever GLP-1 Lau",
-        "• Novo Nordisk (CPSE:NOVO B) Stock Looks Like A Bargain As Shares Fell 5"
-      ]
+      "sinais": []
     },
     {
       "ticker": "SLM",
       "nome": "Sallie Mae",
       "tese": "Empresto a jovens",
       "status": "verde",
-      "sinais": [
-        "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
-        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
-        "• Sallie Mae Cuts Full-Year View After Logging Higher Charge-Offs - WSJ"
-      ]
+      "sinais": []
     },
     {
       "ticker": "O",
       "nome": "Realty Income",
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
-      "sinais": [
-        "• Realty Income (O) Is Reorganizing Into An UPREIT By 2027 - Yahoo Finan",
-        "• 2 Dividend Stocks With Decades of Raises to Buy for 2027 - The Motley ",
-        "• Realty Income to switch to an UPREIT structure (O) - Seeking Alpha"
-      ]
+      "sinais": []
     }
   ]
 }
