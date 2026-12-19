@@ -1,19 +1,27 @@
 {
-  "data": "2026-12-18T13:31:05.028855",
+  "data": "2026-12-19T12:52:46.348201",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• Microsoft, Palo Alto, and More Stocks That Can Survive the Next Wave o",
+        "• Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Busines",
+        "• Citi cuts Microsoft target on near-term headwinds, says shares attract"
+      ]
     },
     {
       "ticker": "AMZN",
       "nome": "Amazon",
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• NYC passes Mamdani-backed bill that Amazon said will make it move deli",
+        "• Jim Cramer says now is the time to scoop up shares of Amazon. Here's w",
+        "• Prediction: A $10,000 Investment in Amazon Made Now Will Be Worth This"
+      ]
     },
     {
       "ticker": "NVDA",
@@ -22,8 +30,8 @@
       "status": "amarelo",
       "sinais": [
         "• See How Much Nvidia Stock Is Held by Members of Congress - WSJ",
-        "• Nvidia stock jumps nearly 12% on cloud business model report as AI tra",
-        "• Micron Spoils the Stock Market Fun—For Now - Barron's"
+        "• Nvidia Stock’s 12% Lutnick Rally Looks Like Desperation - Barron's",
+        "• Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027 - "
       ]
     },
     {
@@ -31,28 +39,44 @@
       "nome": "Daiichi",
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
-      "sinais": []
+      "sinais": [
+        "• Daiichi Sankyo Company, Limited (DSNKY) Stock Price, News, Quote & His",
+        "• Daiichi Sankyo Company Stock Price Forecast. Should You Buy DSNKY? - S",
+        "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
+      ]
     },
     {
       "ticker": "NVO",
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Lo",
+        "• What Does Novo Nordisk (NVO) FDA Approval Of Glemway Mean For Investor",
+        "• Novo Snatches An Obesity Win. So Why Is The Stock Losing? - Investor's"
+      ]
     },
     {
       "ticker": "SLM",
       "nome": "Sallie Mae",
       "tese": "Empresto a jovens",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• Why Sallie Mae (SLM) shares are plunging today - Yahoo Finance",
+        "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
+        "• 2026 Year-End Cassandra Unchained Stock Universe & Review with Updated"
+      ]
     },
     {
       "ticker": "O",
       "nome": "Realty Income",
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
-      "sinais": []
+      "sinais": [
+        "• Realty Income (O) Is Reorganizing Into An UPREIT By 2027 - Yahoo Finan",
+        "• Realty Income Stock in 5 Years: Here's the Price I Expect - The Motley",
+        "• Realty Income Yields Nearly 3 Times the Average 12-Month CD but There'"
+      ]
     }
   ]
 }
