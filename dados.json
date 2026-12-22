@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-21T16:28:26.509781",
+  "data": "2026-12-22T14:43:30.175956",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• Satya Nadella Sold Half His Microsoft Stock for $285 Million in 2021, ",
-        "• Microsoft Stock Named Top Large-Cap Pick For 2027 - Investor's Busines",
-        "• Cybersecurity Stocks Stand to Benefit From Microsoft CEO’s AI Warning "
+        "• Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My",
+        "• Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next - Yahoo",
+        "• Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, an"
       ]
     },
     {
@@ -18,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Amazon and Google Now Own About $575 Billion of Anthropic Stock - Yaho",
-        "• Amazon Strikes Deal With Instinct For AI Shopping After Blocking Muse ",
-        "• Jim Cramer cuts to the chase with Amazon stock investors - TheStreet"
+        "• Amazon's nuclear deal lights up Vistra and X-Energy stocks - Yahoo Fin",
+        "• Amazon Strikes AI Shopping Deal With Instinct. What It Means For Meta'",
+        "• Cathie Wood’s ARK sells Amazon stock, buys Archer Aviation - Investing"
       ]
     },
     {
@@ -37,7 +37,7 @@
       "status": "amarelo",
       "sinais": [
         "• Daiichi Sankyo Company, Limited (DSNKY) stock price, news, quote and h",
-        "• DAIICHI SANKYO S/ADR (DSNKY) Stock Price and Data - Business Insider",
+        "• Daiichi Life Group American Depositary Receipts Unsponsored (DLICY: OT",
         "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
       ]
     },
@@ -45,8 +45,12 @@
       "ticker": "NVO",
       "nome": "Novo Nordisk",
       "tese": "Tiro a fome com hormona",
-      "status": "verde",
-      "sinais": []
+      "status": "vermelho",
+      "sinais": [
+        "🔴 Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is ",
+        "🔴 The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s G",
+        "🔴 Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a B"
+      ]
     },
     {
       "ticker": "SLM",
@@ -65,9 +69,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Here's How Much $50,000 Invested in Realty Income Stock Pays Each Year",
-        "• Realty Income Stock in 5 Years: Here's the Price I Expect - Yahoo Fina",
-        "• Realty Income Yields Nearly 3 Times the Average 12-Month CD but There'"
+        "• 4 Monthly Dividend Stocks That Pay Retirees Like a Paycheck - Yahoo Fi",
+        "• Better Dividend Stock to Buy Before the End of the Year With $1,000: C",
+        "• 5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends "
       ]
     }
   ]
