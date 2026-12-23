@@ -1,5 +1,5 @@
 {
-  "data": "2026-12-22T14:43:30.175956",
+  "data": "2026-12-23T14:32:19.285088",
   "empresas": [
     {
       "ticker": "MSFT",
@@ -7,9 +7,9 @@
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
       "sinais": [
-        "• Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My",
-        "• Why Apple Stock Beat Nvidia And Microsoft, And What Comes Next - Yahoo",
-        "• Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, an"
+        "• Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, an",
+        "• How Investors Are Reacting To Microsoft (MSFT) AI Cyber Threat Warning",
+        "• Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My"
       ]
     },
     {
@@ -18,9 +18,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Amazon's nuclear deal lights up Vistra and X-Energy stocks - Yahoo Fin",
-        "• Amazon Strikes AI Shopping Deal With Instinct. What It Means For Meta'",
-        "• Cathie Wood’s ARK sells Amazon stock, buys Archer Aviation - Investing"
+        "• What's The One Risk Amazon Stock Investors Should Know? - Yahoo Financ",
+        "• Ranking the Best \"Magnificent Seven\" Stocks to Buy for 2027. Here's My",
+        "• Amazon Strikes AI Shopping Deal With Instinct. What It Means For Meta'"
       ]
     },
     {
@@ -28,7 +28,11 @@
       "nome": "NVIDIA",
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
-      "sinais": []
+      "sinais": [
+        "• Nvidia Stock Is Doing Something for Only the 7th Time in History, and ",
+        "• Prediction: Nvidia Stock Will Be Here 1 Year From Now - Nasdaq",
+        "• Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA "
+      ]
     },
     {
       "ticker": "D4S",
@@ -38,7 +42,7 @@
       "sinais": [
         "• Daiichi Sankyo Company, Limited (DSNKY) stock price, news, quote and h",
         "• Daiichi Life Group American Depositary Receipts Unsponsored (DLICY: OT",
-        "• Australia's Challenger gets revised takeover offer from Japan's Daiich"
+        "• Daiichi Sankyo flags accounting error, as shares tank despite revenue "
       ]
     },
     {
@@ -47,9 +51,9 @@
       "tese": "Tiro a fome com hormona",
       "status": "vermelho",
       "sinais": [
-        "🔴 Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is ",
-        "🔴 The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s G",
-        "🔴 Why Eli Lilly Stock Looks Risky and a Tough Competitor Seems to Be a B"
+        "• Novo Nordisk A/S – Share repurchase programme - Nasdaq",
+        "• Novo Nordisk A/S - share repurchase programme - Yahoo Finance",
+        "🔴 Novo Nordisk Stock at 11 Times Earnings vs. Eli Lilly at 43: Which Is "
       ]
     },
     {
@@ -69,9 +73,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• 4 Monthly Dividend Stocks That Pay Retirees Like a Paycheck - Yahoo Fi",
         "• Better Dividend Stock to Buy Before the End of the Year With $1,000: C",
-        "• 5 High-Yield Dividend Stocks Retirees Should Buy Before the Year Ends "
+        "• Realty Income: A New Structure And A Safe Dividend (NYSE:O) - Seeking ",
+        "• 4 Monthly Dividend Stocks That Pay Retirees Like a Paycheck - Yahoo Fi"
       ]
     }
   ]
