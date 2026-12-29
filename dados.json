@@ -1,16 +1,12 @@
 {
-  "data": "2026-12-28T17:24:47.300248",
+  "data": "2026-12-29T15:31:59.843515",
   "empresas": [
     {
       "ticker": "MSFT",
       "nome": "Microsoft",
       "tese": "Alugo o escritório digital ao mundo",
       "status": "verde",
-      "sinais": [
-        "• Why Microsoft, Private Equity Firms Should Consider Buying CoreWeave -",
-        "• Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex?",
-        "• Microsoft CEO Satya Nadella just delivered a warning on the AI spendin"
-      ]
+      "sinais": []
     },
     {
       "ticker": "AMZN",
@@ -18,9 +14,9 @@
       "tese": "Cobro portagem e alugo a internet",
       "status": "verde",
       "sinais": [
-        "• Mark Cuban’s old baseball card rule meets Amazon stock investors - The",
+        "• Amazon’s Black Box - The Information",
         "• Amazon Looks Like a Deal—Even With $220 Billion in AI Spending - Barro",
-        "• Amazon’s Black Box - The Information"
+        "• Amazon Stock Dips: What's Going On? - Benzinga"
       ]
     },
     {
@@ -29,9 +25,9 @@
       "tese": "Vendo a única pá das minas de IA",
       "status": "amarelo",
       "sinais": [
-        "• If You're Going to Buy Nvidia Stock Now, Here's How You Should Do It -",
-        "• Prediction: $5,000 Invested in Nvidia Will Be Worth This Much by 2030 ",
-        "• Why Nvidia, Intel, and crypto stocks are sliding as chip standoff 'get"
+        "• Nvidia Stock Is Down 41% From Its Peak. Here's the Price I'd Start Buy",
+        "• Nvidia Stock Hobbles Into New Year on Perfect Storm of Bad Omens - Bar",
+        "• Stock Market Today: Dow Dips As Yields Jump; Micron, Nvidia, SpaceX In"
       ]
     },
     {
@@ -40,7 +36,7 @@
       "tese": "Faço mísseis contra cancro",
       "status": "amarelo",
       "sinais": [
-        "• Daiichi Sankyo Company, Limited (DSNKY) stock price, news, quote and h",
+        "• Daiichi Sankyo Company, Limited (DSNKY) Stock Price, News, Quote & His",
         "• Daiichi Life to Restart Variable Life Policies in January - Briefs Fin",
         "• Daiichi Sankyo flags accounting error, as shares tank despite revenue "
       ]
@@ -51,9 +47,9 @@
       "tese": "Tiro a fome com hormona",
       "status": "verde",
       "sinais": [
-        "• Novo Nordisk's New Weight Loss Drug Is Here. Is the Stock Finally a Bu",
-        "• Novo Nordisk A/S (NVO) Is a Trending Stock: Facts to Know Before Betti",
-        "• Novo-Nordisk A/S (NVO) Stock Price and Data - Business Insider"
+        "• Prediction: Novo Stock Will Be Worth This Much by 2030 - The Motley Fo",
+        "• Novo Nordisk (NVO) Stock Moves -2.18%: What You Should Know - Yahoo Fi",
+        "• Novo Nordisk Shares Gain on U.S. Approval of Next-Generation Weight-Lo"
       ]
     },
     {
@@ -62,7 +58,7 @@
       "tese": "Empresto a jovens",
       "status": "verde",
       "sinais": [
-        "• SLM Corporation (SLM) Stock Price, News, Quote & History - Yahoo! Fina",
+        "• Why Sallie Mae (SLM) shares are plunging today - Yahoo Finance",
         "• Sallie Mae Declares Dividends on Preferred Stock Series B and Common S",
         "• Sallie Mae Cuts Full-Year View After Logging Higher Charge-Offs - WSJ"
       ]
@@ -73,9 +69,9 @@
       "tese": "Compro lojas, distribuo renda",
       "status": "verde",
       "sinais": [
-        "• Realty Income (O) Plans a Change Around January 1. What’s Behind It? -",
+        "• Realty Income's 5 Dividend Hikes This Year Added Up to Only 1.7%. Here",
         "• Realty Income Raised Its Dividend a 138th Time. Its $10 Billion Buying",
-        "• Realty Income's 5 Dividend Hikes This Year Added Up to Only 1.7%. Here"
+        "• Realty Income (O) Stock Looks Below Fair Value On Cash Flow - Yahoo Fi"
       ]
     }
   ]
